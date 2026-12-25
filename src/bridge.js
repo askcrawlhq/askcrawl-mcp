@@ -1,7 +1,7 @@
 // Zero-dependency stdio-to-Streamable-HTTP bridge for AskCrawl's hosted MCP server.
 // Node.js 18+, ESM.
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 export const DEFAULT_URL = "https://api.askcrawl.com/mcp";
 export const DEMO_KEY = "ac_DEMO-public-samples-no-charge";
 const BAD_KEY = /[\s\x00-\x1f\x7f]/;

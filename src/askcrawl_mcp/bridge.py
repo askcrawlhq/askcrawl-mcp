@@ -9,7 +9,7 @@ import urllib.error
 import urllib.request
 from typing import Any, Dict, Iterable, List, Optional, TextIO
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 DEFAULT_URL = "https://api.askcrawl.com/mcp"
 DEMO_KEY = "ac_DEMO-public-samples-no-charge"
 _BAD_KEY = re.compile(r"[\s\x00-\x1f\x7f]")

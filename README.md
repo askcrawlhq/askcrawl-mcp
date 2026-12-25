@@ -6,13 +6,13 @@ Official MCP server for [AskCrawl](https://www.askcrawl.com) (Model Context Prot
 **46 platforms, from $0.0013 per answer.** ChatGPT $0.0018, Google AI Overviews $0.0016, Gemini $0.00225, Perplexity $0.0032, Doubao website from $0.00625, Doubao, Yuanbao and Qwen apps $0.0191, DeepSeek API $0.0064, DeepSeek app $0.0221. New accounts get $0.20 of trial credit for answers that cost up to $0.03 each, add-ons included: enough for about 111 ChatGPT answers or 10 from the Doubao app. [All prices](https://www.askcrawl.com/pricing/) · [中文说明](#中文说明)
 <!-- prices:end -->
 
-[PyPI (`askcrawl-mcp`)](https://pypi.org/project/askcrawl-mcp/) · [npm (`askcrawl-mcp`)](https://www.npmjs.com/package/askcrawl-mcp) · [Python SDK (`askcrawl`)](https://pypi.org/project/askcrawl/) · [Node.js SDK (`askcrawl`)](https://www.npmjs.com/package/askcrawl) · [MCP Docs](https://www.askcrawl.com/docs/mcp/)
+[npm (`askcrawl-mcp`)](https://www.npmjs.com/package/askcrawl-mcp) · [Python SDK (`askcrawl`)](https://pypi.org/project/askcrawl/) · [Node.js SDK (`askcrawl`)](https://www.npmjs.com/package/askcrawl) · [MCP Docs](https://www.askcrawl.com/docs/mcp/)
 
 ## 中文说明
 
 **AskCrawl 官方 MCP 服务（`askcrawl-mcp`）：让 Claude Desktop、Claude Code、Cursor、Codex 等 AI 助手直接采集豆包、DeepSeek、元宝、千问、Kimi、文心、ChatGPT、Perplexity、Gemini、Google AI 概览等 46 个真实网页和手机 App 的回答、引用来源、AI 搜索词、商品卡、整屏截图和平台官方分享链接。**
 
-- **开箱即用，零依赖：** 不配 Key 时自动走公开演示 Key（返回存好的真实样例，免费）；配好 `ASKCRAWL_API_KEY` 即刻实时采集。Python 用 `uvx askcrawl-mcp`，Node.js 用 `npx -y askcrawl-mcp`，也支持客户端直连远程地址 `https://api.askcrawl.com/mcp`。
+- **开箱即用，零依赖：** 不配 Key 时自动走公开演示 Key（返回存好的真实样例，免费）；配好 `ASKCRAWL_API_KEY` 即刻实时采集。Node.js 用 `npx -y askcrawl-mcp`，也支持客户端直连远程地址 `https://api.askcrawl.com/mcp`。
 - **整屏截图、官方分享链接与 12 个月留证：** 23 个入口支持整屏截图（21 个支持 `screenshot_if_mentioned` 提到目标品牌才截并计费），19 个入口附平台官方分享链接，每条回答默认留存原始返回与 SHA-256 校验值 12 个月。
 <!-- cost-zh:start -->
 - **国内国外 46 个入口，一个 AskCrawl Key，一种返回格式。** 除了上面这些，还有百度 AI 搜索、夸克搜索、抖音 AI 搜、小红书点点、微信搜一搜 AI、知乎直答。
@@ -37,27 +37,9 @@ Clients that support remote MCP (Claude Code, Cursor, Codex) can connect straigh
 }
 ```
 
-### Option 2: Local stdio MCP via `uvx` (Python) or `npx` (Node.js)
+### Option 2: Local stdio MCP via `npx` (Node.js)
 
-For Claude Desktop and any stdio MCP host, run `askcrawl-mcp` directly. Without `ASKCRAWL_API_KEY`, it runs in free demo mode using saved real answers. Create a live key in the [AskCrawl console](https://www.askcrawl.com/console/keys/?utm_source=askcrawl-mcp).
-
-**Python (`uvx` or `pip install askcrawl-mcp`):**
-
-```json
-{
-  "mcpServers": {
-    "askcrawl": {
-      "command": "uvx",
-      "args": ["askcrawl-mcp"],
-      "env": {
-        "ASKCRAWL_API_KEY": "your_key_here"
-      }
-    }
-  }
-}
-```
-
-**Node.js (`npx` or `npm install -g askcrawl-mcp`):**
+For Claude Desktop and any stdio MCP host, run `askcrawl-mcp` via `npx` (or `npm install -g askcrawl-mcp`). Without `ASKCRAWL_API_KEY`, it runs in free demo mode using saved real answers. Create a live key in the [AskCrawl console](https://www.askcrawl.com/console/keys/?utm_source=askcrawl-mcp).
 
 ```json
 {

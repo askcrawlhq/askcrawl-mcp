@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "askcrawl-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Official MCP server for AskCrawl (46 AI surfaces): connect Claude Desktop, Claude Code, Cursor, Codex and Windsurf to real ChatGPT, Perplexity, Google AI Overview, Doubao (豆包), DeepSeek, Yuanbao (元宝) and Qwen (千问) web & app answers with citations, screenshots and share links. AskCrawl 官方 MCP 服务：让 AI 助手直接采集豆包、DeepSeek、元宝、千问和 ChatGPT 真实回答、引用来源、截图与官方分享链接。"
 readme = "README.md"
 requires-python = ">=3.9"
