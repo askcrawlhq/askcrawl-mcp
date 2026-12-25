@@ -1,0 +1,43 @@
+{
+  "name": "askcrawl-mcp",
+  "version": "0.1.0",
+  "description": "Official MCP server for AskCrawl (46 AI surfaces): connect Claude Desktop, Claude Code, Cursor, Codex and Windsurf to real ChatGPT, Perplexity, Google AI Overview, Doubao (豆包), DeepSeek, Yuanbao (元宝) and Qwen (千问) web & app answers with citations, screenshots and share links.",
+  "type": "module",
+  "bin": {
+    "askcrawl-mcp": "bin/askcrawl-mcp.js"
+  },
+  "exports": {
+    ".": "./src/bridge.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp", "mcp-server", "model-context-protocol", "askcrawl", "geo", "aeo",
+    "ai-visibility", "ai-search", "ai-answers-api", "chatgpt", "perplexity",
+    "google-ai-overviews", "gemini", "doubao", "deepseek", "yuanbao", "qwen",
+    "citations", "screenshots", "share-links", "brand-monitoring",
+    "claude-desktop", "cursor", "claude-code", "codex"
+  ],
+  "homepage": "https://www.askcrawl.com/docs/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/askcrawlhq/askcrawl-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/askcrawlhq/askcrawl-mcp/issues",
+    "email": "support@askcrawl.com"
+  },
+  "author": "AskCrawl <support@askcrawl.com>",
+  "license": "MIT"
+}
