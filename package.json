@@ -11,7 +11,7 @@
   },
   "files": [
     "bin",
-    "src",
+    "src/bridge.js",
     "README.md",
     "CHANGELOG.md",
     "LICENSE"
