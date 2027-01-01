@@ -14,7 +14,7 @@ for (let i = 0; i < argv.length; i += 1) {
   }
   if (arg === "--help" || arg === "-h") {
     process.stdout.write(
-      `askcrawl-mcp ${VERSION} — Official stdio MCP server for AskCrawl (46 AI surfaces).\n` +
+      `askcrawl-mcp ${VERSION} — Official stdio MCP server for AskCrawl (43 AI surfaces).\n` +
       "Usage: askcrawl-mcp [--url <url>] [--demo] [--version]\n" +
       "Env:   ASKCRAWL_API_KEY (defaults to public demo key when unset), ASKCRAWL_MCP_URL\n",
     );

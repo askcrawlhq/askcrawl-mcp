@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "askcrawl-mcp"
-version = "0.1.1"
-description = "Official MCP server for AskCrawl (46 AI surfaces): connect Claude Desktop, Claude Code, Cursor, Codex and Windsurf to real ChatGPT, Perplexity, Google AI Overview, Doubao (豆包), DeepSeek, Yuanbao (元宝) and Qwen (千问) web & app answers with citations, screenshots and share links. AskCrawl 官方 MCP 服务：让 AI 助手直接采集豆包、DeepSeek、元宝、千问和 ChatGPT 真实回答、引用来源、截图与官方分享链接。"
+version = "0.1.2"
+description = "Official Python stdio bridge to AskCrawl’s hosted MCP server. AskCrawl 官方 Python MCP 桥接程序，可查豆包、元宝、DeepSeek 等平台的回答、来源与分享凭证。"
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
@@ -17,7 +17,7 @@ keywords = [
   "google-ai-overviews", "gemini", "doubao", "deepseek", "yuanbao", "qwen",
   "citations", "screenshots", "share-links", "brand-monitoring",
   "claude-desktop", "cursor", "claude-code", "codex",
-  "GEO 监测", "AI 可见度", "豆包", "DeepSeek", "元宝", "千问", "整屏截图", "官方分享链接"
+  "GEO 监测", "AI 可见度", "豆包", "DeepSeek", "元宝", "千问", "回答截图", "官方分享链接"
 ]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -35,12 +35,13 @@ classifiers = [
 askcrawl-mcp = "askcrawl_mcp.cli:main"
 
 [project.urls]
-Homepage = "https://www.askcrawl.com"
-Documentation = "https://www.askcrawl.com/docs/mcp/"
+Homepage = "https://www.askcrawl.com/?ref=askcrawl-mcp&utm_source=askcrawl-mcp"
+Documentation = "https://www.askcrawl.com/docs/mcp/?ref=askcrawl-mcp&utm_source=askcrawl-mcp"
 Source = "https://github.com/askcrawlhq/askcrawl-mcp"
+Changelog = "https://github.com/askcrawlhq/askcrawl-mcp/blob/main/CHANGELOG.md"
 "Python SDK" = "https://pypi.org/project/askcrawl/"
-Pricing = "https://www.askcrawl.com/pricing/"
-"中文文档" = "https://www.askcrawl.com/zh/docs/mcp/"
+Pricing = "https://www.askcrawl.com/pricing/?ref=askcrawl-mcp&utm_source=askcrawl-mcp"
+"中文文档" = "https://www.askcrawl.com/zh/docs/mcp/?ref=askcrawl-mcp&utm_source=askcrawl-mcp"
 
 [tool.setuptools.packages.find]
 where = ["src"]

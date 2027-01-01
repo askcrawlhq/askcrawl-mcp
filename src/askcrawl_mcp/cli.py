@@ -13,7 +13,7 @@ from .bridge import DEFAULT_URL, DEMO_KEY, __version__, Bridge
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="askcrawl-mcp",
-        description="Official stdio MCP server for AskCrawl (46 AI surfaces, sources, searches, screenshots & share links).",
+        description="Official stdio MCP server for AskCrawl (43 AI surfaces, sources, searches, screenshots & share links).",
     )
     parser.add_argument("--version", action="version", version=f"askcrawl-mcp {__version__}")
     parser.add_argument("--url", default=os.environ.get("ASKCRAWL_MCP_URL") or DEFAULT_URL, help="Remote AskCrawl MCP URL")
