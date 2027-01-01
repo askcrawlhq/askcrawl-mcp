@@ -156,6 +156,10 @@ For the Python bridge, run `pip install askcrawl-mcp` in a Python 3.9+ environme
 {"mcpServers":{"askcrawl":{"command":"askcrawl-mcp","args":["--demo"]}}}
 ```
 
+## Glama MCP Server
+
+Before installing, browse all 14 tools and check the ratings on [AskCrawl’s Glama server page](https://glama.ai/mcp/servers/askcrawlhq/askcrawl-mcp). Try a tool online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 <a id="14-mcp-tools-included"></a>
 
 ## MCP tools included
@@ -178,6 +182,7 @@ For the Python bridge, run `pip install askcrawl-mcp` in a Python 3.9+ environme
 
 ## Also available
 
+- [China + Global AI Visibility Monitor](https://github.com/askcrawlhq/china-global-geo-starter) is an MIT-licensed Next.js starter with free demo answers. Deploy it to Vercel without a database.
 - **Python SDK:** [`askcrawl` on PyPI](https://pypi.org/project/askcrawl/) · [GitHub](https://github.com/askcrawlhq/askcrawl-python)
 - **Node.js SDK:** [`askcrawl` on npm](https://www.npmjs.com/package/askcrawl) · [GitHub](https://github.com/askcrawlhq/askcrawl-node)
 - **Claude Code / Codex / Cursor plugin (4 GEO skills + MCP):** [`askcrawl-plugin`](https://github.com/askcrawlhq/askcrawl-plugin)
