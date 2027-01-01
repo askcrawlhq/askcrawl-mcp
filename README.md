@@ -1,4 +1,6 @@
 # askcrawl-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-askcrawlhq-askcrawl-mcp-5b365911/badge.svg)](https://www.tensorblock.co/mcp/servers/github-askcrawlhq-askcrawl-mcp-5b365911)
+
 
 Official MCP server for [AskCrawl](https://www.askcrawl.com) (Model Context Protocol). Connect **Claude Desktop, Claude Code, Cursor, Codex, Windsurf or any stdio MCP client** to AskCrawl's hosted MCP service (`https://api.askcrawl.com/mcp`) and query **46 real AI surfaces**: the websites of ChatGPT, Perplexity, Gemini, Google AI Overviews and Google AI Mode, plus the websites and mobile apps of Doubao (豆包), DeepSeek, Yuanbao (元宝), Qwen (千问), Kimi and ERNIE (文心). Every reply returns the full answer text, cited vs found sources (28 surfaces), AI search queries (23 surfaces), product cards (11 surfaces), optional full-page screenshots (23 surfaces, 21 with conditional `screenshot_if_mentioned`), platform share links (19 surfaces) and 12-month SHA-256 evidence, with 31-province and up to 241-country targeting—plus 30 companion data endpoints including social search and cited post details (`/v1/posts/details/get`) across 8 Chinese social platforms, Reddit and YouTube.
 
